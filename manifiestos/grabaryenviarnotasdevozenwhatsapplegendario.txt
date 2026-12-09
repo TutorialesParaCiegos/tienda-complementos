@@ -1,8 +1,11 @@
---[[1.3
-Cambio de nombre: Se ha renombrado oficialmente a "Grabar y enviar notas de voz en WhatsApp legendario" para unificar y otorgar un nombre más formal.
-Actualizaciones automáticas: A partir de esta versión, el complemento cuenta con un sistema de actualización integrado que te avisará de nuevas versiones o regresiones automáticamente.
-Recepción de futuras versiones: Mientras tengas este complemento instalado, recibirás todas las nuevas actualizaciones y notificaciones de cambios directamente a través de él.
-Soporte para regresiones: Si una actualización futura llega a tener errores, el sistema te avisará para regresar automáticamente a esta versión estable.
-Efectos de sonido y agitación: Se integró un sistema de descarga de paquetes de sonidos personalizables y la función de agitar para grabar y enviar de forma rápida.
-Mejoras de fluidez: Se optimizó el envío de notas de voz, el registro de cambios y el rendimiento general para no interrumpir la grabación.
+--[[1.4
+Contestar llamadas de WhatsApp: Ahora puedes contestar llamadas con este complemento. Entra a WhatsApp, abre el aviso de llamada entrante y, cuando aparezcan los botones de la llamada, ejecuta el complemento para contestar. Antes contestar llamadas era inaccesible.
+Finalizar llamadas de WhatsApp: Ya dentro de la llamada, con sus botones visibles, ejecuta el complemento y la llamada termina. Es una forma rápida de colgar sin buscar el botón.
+Botones visibles: Para contestar o finalizar una llamada, los botones de la llamada deben estar visibles en pantalla.
+Sonidos al contestar y finalizar: Al contestar suena el sonido de grabar y al finalizar suena el de enviar, igual que con las notas de voz, usando el paquete de sonidos que tengas elegido.
+45 paquetes de sonido: Ahora hay 45 paquetes para elegir, incluidos 10 nuevos de sonidos sintetizados y 11 de voces Acapela que dicen el aviso al grabar y al enviar.
+Sonidos más fuertes: Los sonidos de los paquetes nuevos se escuchan con mayor volumen, para que se distingan bien aun con el teléfono a poco volumen.
+Sonido de respaldo incluido: Si todavía no descargas ningún paquete de sonidos, el complemento ya trae un sonido propio para grabar y enviar, así que nunca queda en silencio por falta de archivos.
+Sonidos apagados: Si desactivas los sonidos desde el botón Sonidos, el complemento se mantiene en completo silencio, sin usar ni el sonido de respaldo.
+Descarga de paquetes: Los 45 paquetes se descargan desde el propio complemento con el botón Sonidos, y el primero de la lista queda elegido por defecto.
 ]]
