@@ -1,4 +1,4 @@
---[[1.6
+--[[1.7
 Contestar llamadas de WhatsApp: Ahora puedes contestar llamadas con este complemento. Entra a WhatsApp, abre el aviso de llamada entrante y, cuando aparezcan los botones de la llamada, ejecuta el complemento para contestar. Antes contestar llamadas era inaccesible.
 Finalizar llamadas de WhatsApp: Ya dentro de la llamada, con sus botones visibles, ejecuta el complemento y la llamada termina. Es una forma rápida de colgar sin buscar el botón.
 Botones visibles: Para contestar o finalizar una llamada, los botones de la llamada deben estar visibles en pantalla.
